@@ -30,23 +30,23 @@ class Harbor < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/HarborMyNotes/harbor-cli/releases/download/v0.1.71/harbor-darwin-arm64"
-      sha256 "f4b34d087eef49787db8a2e96b1cabc0376c9f8a88823442c2b9fbe3e7b9ed80"
+      url "https://github.com/HarborMyNotes/harbor-cli/releases/download/v0.1.72/harbor-darwin-arm64"
+      sha256 "6265ab2bba390e50674b924b94ebb5335e086c55360b05c99178420c5b53bbe0"
     end
     on_intel do
-      url "https://github.com/HarborMyNotes/harbor-cli/releases/download/v0.1.71/harbor-darwin-amd64"
-      sha256 "77d4419d0a055be73a1857c3aa6058f5779ca7e8bb984a48388aa19a4247d96c"
+      url "https://github.com/HarborMyNotes/harbor-cli/releases/download/v0.1.72/harbor-darwin-amd64"
+      sha256 "dad826b68ebb027df30b48b0a74a4683afeb0074f59913f827ea2d0deb59df7c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/HarborMyNotes/harbor-cli/releases/download/v0.1.71/harbor-linux-arm64"
-      sha256 "330cf3af9b10279bd00f4433539d38c47f084763e3b89095c3b2bb571ad98a6e"
+      url "https://github.com/HarborMyNotes/harbor-cli/releases/download/v0.1.72/harbor-linux-arm64"
+      sha256 "eb0546a06ef92d7c7fac167c65428fc47695d3e0386b44fe914f978e8d2ce9e1"
     end
     on_intel do
-      url "https://github.com/HarborMyNotes/harbor-cli/releases/download/v0.1.71/harbor-linux-amd64"
-      sha256 "260499cc8d3922bba250b03501f0fda48fc5137b5b616fb156ba49716830f62e"
+      url "https://github.com/HarborMyNotes/harbor-cli/releases/download/v0.1.72/harbor-linux-amd64"
+      sha256 "f735537337ac5f43e4f672f77fa9a3fcb0326961da257b494e99607659a19969"
     end
   end
 
