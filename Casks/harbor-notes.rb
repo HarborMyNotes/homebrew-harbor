@@ -11,8 +11,8 @@
 # The url is the versioned download link the Sparkle appcast uses. The sha256 is
 # for the DMG that link serves.
 cask "harbor-notes" do
-  version "1.1.41"
-  sha256 "bdd225f39c43a09533eba66ba47c203c64ea92c42f9ff0e0be51b4b81e9591ea"
+  version "1.1.43"
+  sha256 "f80c31ddfa6243df2b1ecbb9d8ab86857e6ee6c33a9b16b495b2a8d83f4cd4ca"
 
   url "https://app.harbor.my/download/mac/#{version}"
   name "Harbor"
